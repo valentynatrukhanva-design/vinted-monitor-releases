@@ -1,1 +1,10 @@
-# vinted-monitor-releases
+# Vinted Monitor: готовые версии
+
+Здесь лежит только готовая программа для Windows. Отсюда она сама скачивает обновления.
+
+**[Скачать последнюю версию](https://github.com/valentynatrukhanva-design/vinted-monitor-releases/releases/latest/download/VintedMonitor.exe)**
+
+При первом запуске Windows может показать синее окно «Система Windows защитила ваш компьютер»:
+нажмите «Подробнее» → «Выполнить в любом случае».
+
+Дальше программа при каждом запуске сама проверяет, есть ли новая версия, и предлагает её установить.
